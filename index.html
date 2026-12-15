@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spa Zenit Polanco — Santuario Sensorial & Bienestar Orgánico</title>
+    <!-- Seguridad & LFPDPPP Meta -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://cdn.jsdelivr.net https://fonts.googleapis.com https://fonts.gstatic.com https://images.unsplash.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https://images.unsplash.com data:;">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+
+    <!-- Fuentes Editoriales: Cormorant Garamond & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        :root {
+            --bg-sand: #F6F3EE;
+            --text-dark: #2C2A29;
+            --sage: #7A8B79;
+            --terracotta: #C87A5B;
+            --border-sand: #E5E0D8;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-sand);
+            color: var(--text-dark);
+        }
+        .serif-editorial {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        .organic-card {
+            background: #FFFFFF;
+            border: 1px solid var(--border-sand);
+            border-radius: 24px;
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .organic-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px -15px rgba(44, 42, 41, 0.07);
+        }
+        .grain-overlay {
+            background-image: radial-gradient(rgba(44, 42, 41, 0.03) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="grain-overlay antialiased selection:bg-[#7A8B79]/20">
+
+    <!-- Header / Nav -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-[#F6F3EE]/90 backdrop-blur-md border-b border-[#E5E0D8]">
+        <div class="max-w-7xl mx-auto px-6 h-24 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#C87A5B]"></span>
+                <span class="serif-editorial text-2xl font-semibold tracking-wide">Spa Zenit Polanco</span>
+            </div>
+            <nav class="hidden md:flex items-center space-x-10 text-sm tracking-wide text-[#2C2A29]/80 font-medium">
+                <a href="#rituales" class="hover:text-[#C87A5B] transition-colors">Rituales</a>
+                <a href="#filosofia" class="hover:text-[#C87A5B] transition-colors">Filosofía</a>
+                <a href="#experiencias" class="hover:text-[#C87A5B] transition-colors">Experiencias</a>
+                <a href="#contacto" class="hover:text-[#C87A5B] transition-colors">Ubicación</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <div class="hidden sm:block text-right">
+                    <span class="block text-xs font-semibold text-[#7A8B79]">★ 4.8 (124 reseñas)</span>
+                    <span class="block text-[10px] text-zinc-500">Polanco, CDMX</span>
+                </div>
+                <a href="https://wa.me/525512345678?text=Hola,%20deseo%20agendar%20una%20cita%20en%20Spa%20Zenit%20Polanco" target="_blank" class="bg-[#2C2A29] text-[#F6F3EE] px-6 py-3 rounded-full text-sm font-medium hover:bg-[#C87A5B] transition-all">
+                    Agendar por WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section Editorial -->
+    <section class="pt-36 pb-24 px-6 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-8">
+                <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full border border-[#E5E0D8] bg-white/50 text-xs tracking-widest uppercase text-[#7A8B79]">
+                    <span>Santuario Sensorial en Polanco</span>
+                </div>
+                <h1 class="serif-editorial text-6xl sm:text-8xl font-normal tracking-tight text-[#2C2A29] leading-[0.98]">
+                    El arte de la <br>
+                    <span class="italic font-light text-[#C87A5B]">pausa absoluta.</span>
+                </h1>
+                <p class="text-lg text-[#2C2A29]/70 font-light max-w-xl leading-relaxed">
+                    Un espacio donde la naturaleza y la alta estética se fusionan para devolverle a tu cuerpo y mente el equilibrio esencial. Descubre nuestros rituales botánicos y masajes terapéuticos de autor.
+                </p>
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center space-y-4 sm:space-y-0 sm:space-x-5 pt-4">
+                    <a href="#rituales" class="bg-[#C87A5B] text-white px-8 py-4 rounded-full text-center font-medium hover:bg-[#b2694b] transition-all shadow-sm">
+                        Ver menú de rituales
+                    </a>
+                    <a href="https://wa.me/525512345678?text=Hola,%20deseo%20información%20de%20promociones" target="_blank" class="border border-[#2C2A29]/20 px-8 py-4 rounded-full text-center font-medium hover:border-[#2C2A29] transition-all">
+                        Consulta personalizada
+                    </a>
+                </div>
+            </div>
+            <div class="lg:col-span-5">
+                <div class="relative">
+                    <div class="absolute -inset-4 bg-[#7A8B79]/10 rounded-[32px] blur-xl"></div>
+                    <div class="relative organic-card p-3 bg-white overflow-hidden shadow-xl">
+                        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1000&q=85" alt="Spa Zenit Interior" class="w-full h-[480px] object-cover rounded-2xl filter brightness-95">
+                        <div class="absolute bottom-6 left-6 right-6 bg-white/90 backdrop-blur-md p-4 rounded-xl border border-[#E5E0D8] flex items-center justify-between">
+                            <div>
+                                <h3 class="serif-editorial text-lg font-medium">Ritual Zenit Signature</h3>
+                                <p class="text-xs text-[#7A8B79]">90 min • Aromaterapia & Piedras Calientes</p>
+                            </div>
+                            <span class="font-bold text-[#C87A5B]">$1,850 MXN</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rituales / Servicios con Categorías -->
+    <section id="rituales" class="py-24 px-6 bg-[#EFECE6]">
+        <div class="max-w-7xl mx-auto space-y-16">
+            <div class="text-center max-w-2xl mx-auto space-y-4">
+                <span class="text-xs tracking-widest uppercase text-[#7A8B79] font-semibold">Menú de Tratamientos</span>
+                <h2 class="serif-editorial text-5xl font-normal text-[#2C2A29]">Rituales diseñados para sanar</h2>
+                <p class="text-sm text-[#2C2A29]/70">Selecciona el tratamiento ideal para tu momento actual de bienestar.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="organic-card p-8 space-y-6">
+                    <div class="h-64 rounded-xl overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=600&q=85" alt="Masaje Terapéutico" class="w-full h-full object-cover">
+                    </div>
+                    <div class="space-y-2">
+                        <span class="text-xs text-[#C87A5B] uppercase tracking-wider font-semibold">Terapéutico</span>
+                        <h3 class="serif-editorial text-2xl font-medium">Masaje Profundo Zenit</h3>
+                        <p class="text-xs text-[#2C2A29]/70 leading-relaxed">Libera tensiones musculares crónicas combinando técnicas suecas y aceites esenciales orgánicos de lavanda y eucalipto.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-[#E5E0D8]">
+                        <span class="text-sm font-semibold">60 min • $1,200 MXN</span>
+                        <a href="https://wa.me/525512345678?text=Hola,%20quiero%20reservar%20el%20Masaje%20Profundo%20Zenit" target="_blank" class="bg-[#2C2A29] text-white text-xs px-4 py-2 rounded-full hover:bg-[#C87A5B] transition-colors">Reservar</a>
+                    </div>
+                </div>
+
+                <div class="organic-card p-8 space-y-6">
+                    <div class="h-64 rounded-xl overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&q=85" alt="Facial Botánico" class="w-full h-full object-cover">
+                    </div>
+                    <div class="space-y-2">
+                        <span class="text-xs text-[#C87A5B] uppercase tracking-wider font-semibold">Facial</span>
+                        <h3 class="serif-editorial text-2xl font-medium">Facial Botánico Iluminador</h3>
+                        <p class="text-xs text-[#2C2A29]/70 leading-relaxed">Exfoliación suave con extractos botánicos, mascarilla de arcilla blanca y hidratación profunda con sueros de vitamina C natural.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-[#E5E0D8]">
+                        <span class="text-sm font-semibold">75 min • $1,450 MXN</span>
+                        <a href="https://wa.me/525512345678?text=Hola,%20quiero%20reservar%20el%20Facial%20Botánico%20Iluminador" target="_blank" class="bg-[#2C2A29] text-white text-xs px-4 py-2 rounded-full hover:bg-[#C87A5B] transition-colors">Reservar</a>
+                    </div>
+                </div>
+
+                <div class="organic-card p-8 space-y-6">
+                    <div class="h-64 rounded-xl overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=600&q=85" alt="Hidroterapia" class="w-full h-full object-cover">
+                    </div>
+                    <div class="space-y-2">
+                        <span class="text-xs text-[#C87A5B] uppercase tracking-wider font-semibold">Hidroterapia</span>
+                        <h3 class="serif-editorial text-2xl font-medium">Circuito Hidrotermal</h3>
+                        <p class="text-xs text-[#2C2A29]/70 leading-relaxed">Inmersión en tina de hidromasaje con sales marinas, sauna de cedro y zona de relajación con té orgánico de cortesía.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-[#E5E0D8]">
+                        <span class="text-sm font-semibold">90 min • $1,600 MXN</span>
+                        <a href="https://wa.me/525512345678?text=Hola,%20quiero%20reservar%20el%20Circuito%20Hidrotermal" target="_blank" class="bg-[#2C2A29] text-white text-xs px-4 py-2 rounded-full hover:bg-[#C87A5B] transition-colors">Reservar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & LFPDPPP Legal -->
+    <footer class="bg-[#1C1A19] text-[#F6F3EE] py-16 px-6 mt-20">
+        <div class="max-w-7xl mx-auto space-y-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-12 border-b border-white/10">
+                <div>
+                    <h3 class="serif-editorial text-2xl font-normal mb-3">Spa Zenit Polanco</h3>
+                    <p class="text-xs text-zinc-400 leading-relaxed">Homero 432, Polanco, Miguel Hidalgo, CDMX.<br>Teléfono: 55 1234 5678</p>
+                </div>
+                <div>
+                    <h4 class="text-xs uppercase tracking-widest text-[#C87A5B] font-semibold mb-3">Horarios</h4>
+                    <p class="text-xs text-zinc-400 leading-relaxed">Lunes a Sábado: 9:00 am - 8:00 pm<br>Domingos: 10:00 am - 5:00 pm</p>
+                </div>
+                <div>
+                    <h4 class="text-xs uppercase tracking-widest text-[#C87A5B] font-semibold mb-3">Aviso LFPDPPP</h4>
+                    <p class="text-xs text-zinc-400 leading-relaxed">Tus datos personales están protegidos conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.</p>
+                </div>
+            </div>
+            <div class="flex flex-col sm:flex-row justify-between items-center text-xs text-zinc-500">
+                <span>© 2026 Spa Zenit Polanco. Todos los derechos reservados.</span>
+                <div class="space-x-6 mt-4 sm:mt-0">
+                    <a href="#" class="hover:text-white transition-colors">Aviso de Privacidad</a>
+                    <a href="#" class="hover:text-white transition-colors">Términos y Condiciones</a>
+                    <a href="#" class="hover:text-white transition-colors">Política de Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
